@@ -1,0 +1,6 @@
+{
+  "name": "PJ Alpacas Farm",
+  "description": "Official website for PJ Alpacas Farm - Alpaca & Llama adoption, farm tours, fleece products, and educational workshops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

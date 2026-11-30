@@ -1,0 +1,46 @@
+{
+  "collections": {
+    "animals": {
+      "description": "Alpacas and llamas inventory",
+      "schema": {
+        "name": "string",
+        "type": "string",
+        "breed": "string",
+        "color": "string",
+        "age": "string",
+        "status": "string",
+        "price": "number",
+        "image": "string",
+        "bio": "string"
+      }
+    },
+    "applications": {
+      "description": "Adoption applications",
+      "schema": {
+        "firstName": "string",
+        "lastName": "string",
+        "email": "string",
+        "phone": "string",
+        "status": "string",
+        "submittedAt": "timestamp"
+      }
+    },
+    "contact_messages": {
+      "description": "Messages from the contact form",
+      "schema": {
+        "name": "string",
+        "email": "string",
+        "subject": "string",
+        "message": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "newsletter_subscribers": {
+      "description": "Newsletter email subscribers",
+      "schema": {
+        "email": "string",
+        "subscribedAt": "timestamp"
+      }
+    }
+  }
+}
